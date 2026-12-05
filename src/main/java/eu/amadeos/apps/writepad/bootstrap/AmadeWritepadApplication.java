@@ -15,7 +15,7 @@ public final class AmadeWritepadApplication {
 
     /** Opens the file named as first argument; {@code --sample} shows a few pages of sample text instead. */
     public static void main(String[] args) {
-        AmadeApplication.launch(APP, injector -> {
+        AmadeApplication.launchSingle(APP, args, injector -> {
             MainWindow window = injector.getInstance(MainWindow.class);
             MainPresenter presenter = injector.getInstance(MainPresenter.class);
             window.bind(presenter);
